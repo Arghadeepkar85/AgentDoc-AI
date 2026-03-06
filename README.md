@@ -102,7 +102,7 @@ Each chat session gets a **unique thread_id**, allowing:
 ## Clone the repository
 
     git clone https://github.com/Arghadeepkar85/AgentDoc-AI
-    cd ai-rag-chatbot
+    cd AgentDoc-AI
 
 ## Create virtual environment
 
